@@ -1,0 +1,9 @@
+,min,max,step
+temperature_2m,4.0,23.8,0.99
+cloud_cover,0.0,100.0,5.0
+cloud_cover_mid,0.0,42.0,2.1
+cloud_cover_low,0.0,45.0,2.25
+cloud_cover_high,0.0,100.0,5.0
+weather_code,0.0,3.0,0.15
+apparent_temperature,-0.1,25.4,1.275
+wind_speed_100m,12.9,29.3,0.82

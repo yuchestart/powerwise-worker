@@ -1,0 +1,5 @@
+.dockerignore
+test.py
+*.ipynb
+todo.txt
+.env

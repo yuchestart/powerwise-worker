@@ -1,0 +1,8 @@
+celery[redis]
+redis
+psycopg
+psycopg_binary
+pandas
+xgboost
+requests
+geopandas
